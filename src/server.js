@@ -7,8 +7,6 @@ try {
   if (err.code !== 'ENOENT') throw err; // no .env file is fine on Render
 }
 
-const cors = require("cors");
-
 app.use(cors({
   origin: "https://brainy-mediumspringgreen-mule-35.hostingersite.com",
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
